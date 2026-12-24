@@ -1,0 +1,3 @@
+[submodule "fheroes2-pvp-protocol"]
+	path = fheroes2-pvp-protocol
+	url = https://github.com/fheroes2-multiplayer/fheroes2-pvp-protocol
