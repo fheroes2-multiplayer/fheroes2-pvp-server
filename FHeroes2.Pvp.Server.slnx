@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/source/">
+    <Project Path="source/FHeroes2.Pvp.Server.Host/FHeroes2.Pvp.Server.Host.csproj" />
+    <Project Path="source/FHeroes2.Pvp.Server.Protocol/FHeroes2.Pvp.Server.Protocol.csproj" />
+    <Project Path="source/FHeroes2.Pvp.Server.Web/FHeroes2.Pvp.Server.Web.csproj" />
+  </Folder>
+</Solution>

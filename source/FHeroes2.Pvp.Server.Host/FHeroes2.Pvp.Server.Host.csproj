@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PublishAot>true</PublishAot>
+    <UserSecretsId>dotnet-FHeroes2.Pvp.Server.Host-778756d7-cba8-49a0-966d-f771751b134a</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../FHeroes2.Pvp.Server.Web/FHeroes2.Pvp.Server.Web.csproj" />
+  </ItemGroup>
+
+</Project>

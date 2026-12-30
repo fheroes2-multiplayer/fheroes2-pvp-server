@@ -1,0 +1,13 @@
+[Bb]in/
+[Oo]bj/
+TestResults/
+artifacts/
+nupkgs/
+*.nupkg
+*.snupkg
+
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
